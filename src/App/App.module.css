@@ -1,0 +1,321 @@
+:root {
+  --font-family: "Montserrat", sans-serif;
+  --second-family: "Raleway", sans-serif;
+  --third-family: "Gilroy", sans-serif;
+}
+
+.app {
+  background: #232829;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+h1 {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 110%;
+  letter-spacing: 0.01em;
+  color: #fff;
+
+  span {
+    color: #fdb056;
+  }
+}
+
+
+.wrapper img {
+  width: 380px;
+  height: 767px;
+  border-radius: 24px;
+  object-fit: cover;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+}
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 50px;
+  gap: 80px;
+}
+
+.tarifInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 750px;
+}
+
+.best {
+  display: flex;
+  align-items: center;
+  padding: 30px 20px 26px 80px;
+  padding-left: 100px;
+  background: #313637;
+  border-radius: 34px;
+  position: relative;
+  justify-content: space-around;
+  border: 2px solid #484d4e;
+
+}
+
+.badge {
+  background: #fd5656;
+  border-radius: 0 0 8px 8px;
+  padding: 5px 8px;
+  width: 66px;
+  height: 39px;
+  position: absolute;
+  top: 0px;
+  left: 50px;
+  font-family: var(--third-family);
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 130%;
+  color: #fff;
+}
+
+.hit {
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 130%;
+  letter-spacing: 0.03em;
+  color: #fdb056;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.best .left {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+
+  .label {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 26px;
+    line-height: 120%;
+    color: #fff;
+  }
+
+  .priceBox {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-end;
+  }
+
+  .price {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 50px;
+    line-height: 100%;
+    color: #fdb056;
+  }
+
+  .oldPrice {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 120%;
+    color: #919191;
+    text-decoration: line-through;
+  }
+}
+
+.best .right {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 130%;
+  color: #fff;
+  max-width: 320px;
+  text-align: start;
+}
+
+.tarifs {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  width: 100%;
+
+  .plan {
+    display: flex;
+    flex-direction: column;
+    background: #313637;
+    border: 2px solid #484d4e;
+    border-radius: 40px;
+    padding: 70px 21px 26px;
+    position: relative;
+    max-width: 240px;
+    width: 100%;
+    max-height: 335px;
+    height: 100%;
+    gap: 20px;
+    cursor: pointer;
+
+    .label {
+      font-family: var(--font-family);
+      font-weight: 500;
+      font-size: 26px;
+      line-height: 120%;
+      color: #fff;
+    }
+
+    .left {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      align-items: center;
+
+      .priceBox {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-end;
+      }
+
+      .price {
+        font-family: var(--font-family);
+        font-weight: 600;
+        font-size: 50px;
+        line-height: 100%;
+        color: #fdb056;
+      }
+
+      .oldPrice {
+        font-family: var(--font-family);
+        font-weight: 400;
+        font-size: 24px;
+        line-height: 120%;
+        color: #919191;
+        text-decoration: line-through;
+      }
+    }
+
+    .right {
+      font-family: var(--font-family);
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 130%;
+      color: #fff;
+      max-width: 320px;
+      text-align: start;
+    }
+  }
+}
+
+.attention {
+  display: flex;
+  align-items: flex-start;
+  text-align: start;
+  gap: 5px;
+  border-radius: 20px;
+  padding: 18px 20px;
+  background: #2d3233;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 130%;
+  color: #fff;
+  max-width: 499px;
+  width: 100%;
+}
+
+.checker {
+  max-width: 650px;
+
+  input {
+    display: none;
+  }
+
+  svg {
+    cursor: pointer;
+  }
+
+  label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+    p {
+      font-family: var(--font-family);
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 110%;
+      color: #cdcdcd;
+      text-decoration: underline;
+      text-decoration-skip-ink: none;
+      text-align: start;
+    }
+  }
+}
+
+button {
+  background: #fdb056;
+  border-radius: 20px;
+  padding: 20px 60px;
+  width: 352px;
+  height: 66px;
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 130%;
+  color: #191e1f;
+}
+
+.saleInfo {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 120%;
+  color: #9b9b9b;
+  text-align: start;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+  border: 1px solid #484d4e;
+  border-radius: 30px;
+  padding: 20px;
+  max-width: 1216px;
+  max-height: 231px;
+  width: 100%;
+  height: 100%;
+  gap: 30px;
+  margin-bottom: 150px;
+
+  h3 {
+    border: 1px solid #81fe95;
+    border-radius: 30px;
+    padding: 16px 30px 18px;
+    width: 461px;
+    height: 68px;
+    background: #2d3233;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 28px;
+    line-height: 120%;
+    color: #81fe95;
+  }
+
+  p {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 130%;
+    color: #dcdcdc;
+    text-align: start;
+  }
+}
+
+.active {
+  border: 2px solid #fdb056 !important;
+}

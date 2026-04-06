@@ -27,11 +27,11 @@ h1 {
 
 
 .wrapper img {
-  width: 380px;
-  height: 767px;
+  max-width: 380px;
+  width: 100%;
+  max-height: 767px;
   border-radius: 24px;
   object-fit: cover;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
 }
 
 .wrapper {
@@ -56,9 +56,8 @@ h1 {
   background: #313637;
   border-radius: 34px;
   position: relative;
-  justify-content: space-around;
+  justify-content: space-between;
   border: 2px solid #484d4e;
-
 }
 
 .badge {
@@ -318,4 +317,54 @@ footer {
 
 .active {
   border: 2px solid #fdb056 !important;
+}
+
+@media (max-width: 850px) {
+  .wrapper {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+}
+
+@media (max-width:1094px) {
+  .best {
+    align-items: center;
+  }
+
+
+  .tarifs {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+
+    .plan {
+      max-width: 100%;
+      padding: 30px 20px 26px 100px;
+      width: 100%;
+      align-items: center;
+      justify-content: space-between;
+      flex-direction: row;
+    }
+  }
+}
+
+@media (max-width: 992px) {
+  .wrapper img {
+    max-width: 300px;
+  }
+
+
+}
+
+@media (max-width: 768px) {
+  .wrapper img {
+    max-width: 240px;
+  }
+}
+
+@media (max-width: 480px) {
+  .wrapper img {
+    max-width: 180px;
+  }
 }

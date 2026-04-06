@@ -6,8 +6,8 @@ import { setPurchased } from "../../store/purchasedSlice/purchasedSlice";
 import { useDispatch } from "react-redux";
 export const Header = () => {
     const purchased = useSelector(purchasedSelector);
-    const [time, setTime] = useState(0);
-const dispatch = useDispatch(); 
+    const [time, setTime] = useState(120);
+    const dispatch = useDispatch();
     useEffect(() => {
         if (!purchased) return;
 

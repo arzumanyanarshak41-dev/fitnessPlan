@@ -1,18 +1,41 @@
-# React + Vite
+# 💪 Fitness Plan App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern fitness web application for selecting and managing workout plans.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📸 Preview
 
-## React Compiler
+![App Screenshot](./public/Screenshot%202026-04-06%20at%2016.31.55.png)
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+---
 
-Note: This will impact Vite dev & build performances.
+## Features
 
-## Expanding the ESLint configuration
+- Browse fitness plans
+- Choose and purchase a plan
+- Countdown timer after purchase
+- State management with Redux Toolkit
+- Built with React Hooks
+- Responsive design
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Tech Stack
+
+- React
+- TypeScript
+- Redux Toolkit
+- React Hooks (useState, useEffect)
+- CSS Modules
+
+---
+
+## Installation
+
+```bash
+git clone https://github.com/arzumanyanarshak41-dev/fitnessPlan.git
+cd fitnessPlan
+npm install
+npm run dev
+```
